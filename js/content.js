@@ -11,6 +11,7 @@ window.portfolioData = {
     type: "Education", title: "Bachelor of Business in Information Systems", organization: "University of Wollongong in Dubai", location: "Dubai, United Arab Emirates", dates: "2023 - 2026", detail: "Business and technology studies focused on information systems, operations, data, and the practical application of digital tools."
   }],
   experience: [
+    { type: "Experience", title: "Marketing Assistant", organization: "Hudson Digs Realty", location: "New Jersey, United States", dates: "Sep 2026 - Present", detail: "Supports marketing at Hudson Digs Realty." },
     { type: "Experience", title: "Web Developer", organization: "Weiss Group", location: "California, United States", dates: "May 2026 - Aug 2026", detail: "Add approved project responsibilities, technologies used, and verified outcomes from this role." },
     { type: "Experience", title: "Social Media Manager", organization: "SBH Construction Group", location: "California, United States", dates: "Mar 2026 - May 2026", detail: "Add the channels managed, content responsibilities, campaign scope, and verified results." },
     { type: "Experience", title: "Marketing Intern", organization: "Keeta", location: "Dubai, United Arab Emirates", dates: "Jan 2026 - Mar 2026", detail: "Add approved campaign activities, research, coordination responsibilities, and measurable outcomes." },
